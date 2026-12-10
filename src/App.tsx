@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { onAuthStateChanged, signInWithPopup, signOut, type User } from 'firebase/auth';
 import { Menu, RefreshCw, Sprout } from 'lucide-react';
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { auth, googleAuthProvider } from './lib/firebase.ts';
 import { apiFetch } from './lib/api.ts';
 import type {
@@ -683,6 +684,7 @@ export default function App() {
         </main>
       </div>
     </div>
+    <SpeedInsights />
     </MotionConfig>
   );
 }
